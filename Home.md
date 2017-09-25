@@ -13,6 +13,10 @@ docker run -d --name portainer --restart always -p 9000:9000 --privileged -v /va
 sudo docker run --name portainer -d -p 9000:9000 -v /var/run/docker.sock:/var/run/docker.sock portainer/portainer:1.13.4
 </pre>
 
+Запуск portainer после перезагрузки:
+<pre>
+sudo docker start portainer
+</pre>
 
 2. Для запуска приложения необходимо запустить базу данных - используется Cassandra. Наиболее удобный способ запуска - через Docker.
 
