@@ -22,5 +22,9 @@
 - User can change entity data (edit all fields except of key(Id))
 - All change actions recorded to Log 
 
+# Geo Entities search
+- Use advanced search for Entity names
+
+
 
 
